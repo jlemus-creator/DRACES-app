@@ -1,0 +1,24 @@
+# Node modules
+node_modules/
+client/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build React
+client/build/
+
+# Local environment
+.env
+.env.local
+.env.*.local
+
+# Database (NO subir la base real)
+db/draces.db
+*.db
+
+# System files
+.DS_Store
+Thumbs.db

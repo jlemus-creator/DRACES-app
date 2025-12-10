@@ -1,0 +1,164 @@
+[
+  {
+    "row": {
+      "codigo": "#022318",
+      "Nombre": "Laboratorio Clínico Biológico Ebenezer",
+      "Tipo": "Laboratorio Clínico Nivel II",
+      "Propietario": "Estefany Carolina Ceijas Orozco",
+      "Representante": "",
+      "Responsable": "Licda. Estefany Carolina Ceijas Orozco",
+      "Dirección": "Abajo De La Estación De Policía Del Centro  Antes De Llegar A La Entrada Del Estadio",
+      "zona": 0,
+      "Departamento": "Quetzaltenango",
+      "Municipio": "San Miguel Siguila",
+      "Teléfono": "",
+      "Email": "",
+      "Estado en UAA": "Provisional"
+    },
+    "error": "Municipio no coincide (depto Quetzaltenango): 'San Miguel Siguila'"
+  },
+  {
+    "row": {
+      "codigo": "#022178",
+      "Nombre": "Medicina La Fe",
+      "Tipo": "Clínica Médica General",
+      "Propietario": "Hilda Marisol López Tohom",
+      "Representante": "",
+      "Responsable": "",
+      "Dirección": "Aldea La Emboscada  Carretera A Cajola",
+      "zona": 0,
+      "Departamento": "Quetzaltenango",
+      "Municipio": "San Miguel Siguila",
+      "Teléfono": "",
+      "Email": "",
+      "Estado en UAA": "Provisional"
+    },
+    "error": "Municipio no coincide (depto Quetzaltenango): 'San Miguel Siguila'"
+  },
+  {
+    "row": {
+      "codigo": "#022177",
+      "Nombre": "Clínica Médica General",
+      "Tipo": "Clínica Médica General",
+      "Propietario": "Melvin Irlando Reyes López",
+      "Representante": "",
+      "Responsable": "Benjamín Pérez Pérez",
+      "Dirección": "Aldea La Emboscada  Carretera A Cajola  La Cabaña De Silvia",
+      "zona": "",
+      "Departamento": "Quetzaltenango",
+      "Municipio": "San Miguel Siguila",
+      "Teléfono": "",
+      "Email": "",
+      "Estado en UAA": "Provisional"
+    },
+    "error": "Municipio no coincide (depto Quetzaltenango): 'San Miguel Siguila'"
+  },
+  {
+    "row": {
+      "codigo": "#020850",
+      "Nombre": "Centro De Estética Y Control De Peso Corporal Nivel I",
+      "Tipo": "Centro De Estética Y Control De Peso Corporal Nivel I",
+      "Propietario": "Otros",
+      "Representante": "",
+      "Responsable": "",
+      "Dirección": "",
+      "zona": 6,
+      "Departamento": "Quiché",
+      "Municipio": "Santa Cruz Del Quiché",
+      "Teléfono": "",
+      "Email": "",
+      "Estado en UAA": "Provisional"
+    },
+    "error": "Fila incompleta (requiere: Nombre, Dirección, Departamento, Municipio, Tipo)"
+  },
+  {
+    "row": {
+      "codigo": "#003503",
+      "Nombre": "Laboratorio Dental",
+      "Tipo": "Laboratorio Dental",
+      "Propietario": "Josue Isaías Duarte Duarte",
+      "Representante": "",
+      "Responsable": "Tecnico Dental. Josue Isaías Duarte Duarte",
+      "Dirección": "Barrio Valle Lindo",
+      "zona": "",
+      "Departamento": "Jutiapa",
+      "Municipio": "",
+      "Teléfono": "4408-9831",
+      "Email": "",
+      "Estado en UAA": ""
+    },
+    "error": "Fila incompleta (requiere: Nombre, Dirección, Departamento, Municipio, Tipo)"
+  },
+  {
+    "row": {
+      "codigo": "#000238",
+      "Nombre": "Sanatorio  Genesis Centro De Especialidades Medico Quirurgica No. 1",
+      "Tipo": "Sanatorio",
+      "Propietario": "José Frisly Aguilón García",
+      "Representante": "",
+      "Responsable": "Dr. José Frisly Aguilón García",
+      "Dirección": "3A. Avenida 3-27",
+      "zona": 2,
+      "Departamento": "Quetzaltenango",
+      "Municipio": "",
+      "Teléfono": "7763-8682",
+      "Email": "genesiscentromedico@hotmail.com",
+      "Estado en UAA": ""
+    },
+    "error": "Fila incompleta (requiere: Nombre, Dirección, Departamento, Municipio, Tipo)"
+  },
+  {
+    "row": {
+      "codigo": "#000218",
+      "Nombre": "Clinica Dental",
+      "Tipo": "Clínica Dental",
+      "Propietario": "Elvita Rosmery De Leon Rodríguez",
+      "Representante": "",
+      "Responsable": "Dra. Elvita Rosmery De Leon Rodríguez",
+      "Dirección": "23 Calle 20-35  Villa Hermosa  San Miguel",
+      "zona": 7,
+      "Departamento": "Guatemala",
+      "Municipio": "",
+      "Teléfono": "4154-5253",
+      "Email": "merigelle05@gmail.com",
+      "Estado en UAA": ""
+    },
+    "error": "Fila incompleta (requiere: Nombre, Dirección, Departamento, Municipio, Tipo)"
+  },
+  {
+    "row": {
+      "codigo": "#000149",
+      "Nombre": "Clinica Dental  Cuidentpro",
+      "Tipo": "Clínica Dental",
+      "Propietario": "Byron Alexander Hernández Estrada",
+      "Representante": "",
+      "Responsable": "Dr. Byron Alexander Hernández Estrada",
+      "Dirección": "1A. Calle 2-39",
+      "zona": 1,
+      "Departamento": "Guatemala",
+      "Municipio": "",
+      "Teléfono": "6631-7757",
+      "Email": "dr.hernandezbh@gmail.com",
+      "Estado en UAA": ""
+    },
+    "error": "Fila incompleta (requiere: Nombre, Dirección, Departamento, Municipio, Tipo)"
+  },
+  {
+    "row": {
+      "codigo": "#000060",
+      "Nombre": "Clinica Medica Especializada En Pediatría",
+      "Tipo": "Clínica Médica Especializada",
+      "Propietario": "Fredy Rocael Joachín Domínguez",
+      "Representante": "N/A",
+      "Responsable": "Dr. Fredy Rocael Joachín Domínguez",
+      "Dirección": "1A. Calle 2-40 Canton El Mosquito",
+      "zona": 3,
+      "Departamento": "",
+      "Municipio": "",
+      "Teléfono": "5979-7759",
+      "Email": "JOAQUIN_FREDY@YAHOO.ES",
+      "Estado en UAA": ""
+    },
+    "error": "Fila incompleta (requiere: Nombre, Dirección, Departamento, Municipio, Tipo)"
+  }
+]

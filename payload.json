@@ -1,0 +1,67 @@
+[
+  {
+    "codigo": "",
+    "codigo_anterior": "A001",
+    "nombre": "Centro de Salud Las Flores",
+    "tipo_establecimiento": "Centro de Salud",
+    "propietario": null,
+    "representante_legal": null,
+    "profesional_responsable": null,
+    "direccion": "Colonia Las Flores, zona 3",
+    "zona": "3",
+    "departamento_id": 1,
+    "municipio_id": 1
+  },
+  {
+    "codigo": "",
+    "codigo_anterior": "A002",
+    "nombre": "Clínica Dental San Juan",
+    "tipo_establecimiento": "Clínica Dental",
+    "propietario": "Juan Pérez",
+    "representante_legal": null,
+    "profesional_responsable": "Dra. María Gómez",
+    "direccion": "6a Avenida 10-45 zona 7",
+    "zona": "7",
+    "departamento_id": 1,
+    "municipio_id": 2
+  },
+  {
+    "codigo": "",
+    "codigo_anterior": "A003",
+    "nombre": "Farmacia El Buen Precio",
+    "tipo_establecimiento": "Farmacia",
+    "propietario": "Farmacias Unidas S.A.",
+    "representante_legal": "Lic. Pedro López",
+    "profesional_responsable": null,
+    "direccion": "Boulevard Principal 23-10 zona 1",
+    "zona": "1",
+    "departamento_id": 1,
+    "municipio_id": 3
+  },
+  {
+    "codigo": "",
+    "codigo_anterior": "A004",
+    "nombre": "Hospital General San José",
+    "tipo_establecimiento": "Hospital",
+    "propietario": "Ministerio de Salud",
+    "representante_legal": null,
+    "profesional_responsable": "Dr. Carlos Martínez",
+    "direccion": "Km 15 Carretera al Pacífico",
+    "zona": null,
+    "departamento_id": 2,
+    "municipio_id": 5
+  },
+  {
+    "codigo": "",
+    "codigo_anterior": "A005",
+    "nombre": "Centro de Cuidado Infantil Mi Futuro",
+    "tipo_establecimiento": "Centro de Cuidado Infantil",
+    "propietario": "Fundación Mi Futuro",
+    "representante_legal": null,
+    "profesional_responsable": "Lic. Ana Morales",
+    "direccion": "Barrio La Esperanza, 2a Calle",
+    "zona": "5",
+    "departamento_id": 3,
+    "municipio_id": 8
+  }
+]
